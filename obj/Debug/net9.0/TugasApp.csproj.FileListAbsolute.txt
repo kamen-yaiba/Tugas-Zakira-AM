@@ -1,0 +1,14 @@
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\bin\Debug\net9.0\TugasApp.exe
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\bin\Debug\net9.0\TugasApp.deps.json
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\bin\Debug\net9.0\TugasApp.runtimeconfig.json
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\bin\Debug\net9.0\TugasApp.dll
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\bin\Debug\net9.0\TugasApp.pdb
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\obj\Debug\net9.0\TugasApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\obj\Debug\net9.0\TugasApp.AssemblyInfoInputs.cache
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\obj\Debug\net9.0\TugasApp.AssemblyInfo.cs
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\obj\Debug\net9.0\TugasApp.csproj.CoreCompileInputs.cache
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\obj\Debug\net9.0\TugasApp.dll
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\obj\Debug\net9.0\refint\TugasApp.dll
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\obj\Debug\net9.0\TugasApp.pdb
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\obj\Debug\net9.0\TugasApp.genruntimeconfig.cache
+C:\Users\zakir\OneDrive\Documents\GitHub\tugas\TugasApp\obj\Debug\net9.0\ref\TugasApp.dll
